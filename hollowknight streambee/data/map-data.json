@@ -1,0 +1,92 @@
+[
+  {
+    "id": "dirtmouth",
+    "title": "Bocasucia",
+    "x": 42.0,
+    "y": 19.0
+  },
+  {
+    "id": "forgotten-crossroads",
+    "title": "Cruces Olvidados", 
+    "x": 50.0,
+    "y": 30.0
+  },
+  {
+    "id": "greenpath",
+    "title": "Sendero Verde",
+    "x": 20.0,
+    "y": 30.0
+  },
+  {
+    "id": "fungal-wastes",
+    "title": "Baldíos Fúngicos",
+    "x": 40.0,
+    "y": 55.0
+  },
+  {
+    "id": "city-of-tears",
+    "title": "Ciudad de Lágrimas",
+    "x": 64.0,
+    "y": 55.0
+  },
+  {
+    "id": "crystal-peak",
+    "title": "Pico Cristalino",
+    "x": 64.5,
+    "y": 20.0
+  },
+  {
+    "id": "resting-grounds",
+    "title": "Tierras de Descanso",
+    "x": 82.5,
+    "y": 30.5
+  },
+  {
+    "id": "royal-waterways",
+    "title": "Vías Reales",
+    "x": 62.0,
+    "y": 70.0
+  },
+  {
+    "id":"deepnest",
+    "title": "Nido Profundo",
+    "x": 24.0,
+    "y": 75.0
+  },
+  {
+    "id": "fogs-canyon",
+    "title": "Cañón de la Niebla",
+    "x": 30.0,
+    "y": 45.0
+  },
+  {
+    "id": "queens-gardens",
+    "title": "Jardines de la Reina",
+    "x": 16.0,
+    "y": 54.0
+  },
+  {
+    "id": "howling-cliffs",
+    "title": "Acantilados Aulladores",
+    "x": 24.5,
+    "y": 10.5
+  },
+  {
+    "id": "kingdoms-edge",
+    "title": "Límites del Reino",
+    "x": 90.0,
+    "y": 68.0
+  },
+  {
+    "id": "the-hive",
+    "title": "La Colmena",
+    "x": 92.0,
+    "y": 84.0
+  },
+  {
+    "id": "ancient-basin",
+    "title": "Cuenca Antigua",
+    "x": 67.0,
+    "y": 93.0
+  }
+]

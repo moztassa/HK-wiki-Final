@@ -1,0 +1,182 @@
+[
+  {
+    "id": "brujula-caprichosa",
+    "name": "Brújula Caprichosa",
+    "type": "Amuleto",
+    "tags": ["mapa", "utilidad", "barato"],
+    "image": "assets/images/amuletos/brujula-caprichosa.png",
+    "short": "Muestra tu posición en el mapa. Cuesta 1 muesca.",
+    "long": "Susurra su ubicación al portador.\nUn amuleto invaluable para cualquiera que explore territorio desconocido.",
+    "stats": {
+      "Coste": "1 Muesca",
+      "Efecto": "Muestra la ubicación del Caballero en el mapa.",
+      "Vendido por": "Iselda en Bocasucia por 220 Geo."
+    },
+    "related": ["iselda", "cornifer"]
+  },
+  {
+    "id": "corte-rapido",
+    "name": "Corte Rápido",
+    "type": "Amuleto",
+    "tags": ["aguijon", "combate", "caro"],
+    "image": "assets/images/amuletos/corte-rapido.png",
+    "short": "Aumenta la velocidad de ataque del aguijón. Cuesta 3 muescas.",
+    "long": "Nacido de la envidia de un guerrero que no podía blandir su aguijón con la velocidad necesaria.\nAumenta la velocidad de los ataques del aguijón, permitiendo al portador golpear a los enemigos más a menudo.",
+    "stats": {
+      "Coste": "3 Muescas",
+      "Efecto": "Reduce el tiempo de ataque de 0.38s a 0.25s.",
+      "Ubicación": "Límites del Reino, en un cofre en el área de entrenamiento de Nailmaster Oro."
+    },
+    "related": ["nailmaster-oro", "kingdoms-edge"]
+  },
+  {
+    "id": "receptaculo-de-alma",
+    "name": "Receptáculo de Alma",
+    "type": "Amuleto",
+    "tags": ["alma", "hechizo"],
+    "image": "assets/images/amuletos/receptaculo-de-alma.png",
+    "short": "Aumenta la cantidad de ALMA obtenida al golpear enemigos. Cuesta 2 muescas.",
+    "long": "Un amuleto que contiene un ALMA líquida. Aumenta la cantidad de ALMA recibida al golpear a un enemigo con el aguijón.",
+    "stats": {
+      "Coste": "2 Muescas",
+      "Efecto": "Gana +3 ALMA extra por golpe (de 11 a 14).",
+      "Ubicación": "Cruces Olvidados, en la habitación al este de la pelea contra el Falso Caballero, tras una pared rompible."
+    },
+    "related": ["forgotten-crossroads", "atrapa-almas"]
+  },
+  {
+    "id": "atrapa-almas",
+    "name": "Atrapa-almas",
+    "type": "Amuleto",
+    "tags": ["alma", "hechizo", "caro"],
+    "image": "assets/images/amuletos/atrapa-almas.png",
+    "short": "Aumenta mucho la cantidad de ALMA obtenida al golpear. Cuesta 4 muescas.",
+    "long": "Un amuleto tallado en mármol blanco, que se dice contiene ALMA. Aumenta significativamente la cantidad de ALMA recibida al golpear a un enemigo.",
+    "stats": {
+      "Coste": "4 Muescas",
+      "Efecto": "Gana +8 ALMA extra por golpe (de 11 a 19).",
+      "Ubicación": "Santuario de Almas (Ciudad de Lágrimas), como recompensa por derrotar al Maestro de Almas."
+    },
+    "related": ["city-of-tears", "soul-master", "receptaculo-de-alma"]
+  },
+  {
+    "id": "fuerza-irrompible",
+    "name": "Fuerza Irrompible",
+    "type": "Amuleto",
+    "tags": ["aguijon", "combate", "caro", "irrompible"],
+    "image": "assets/images/amuletos/fuerza-irrompible.png",
+    "short": "Aumenta el daño del aguijón en un 50%. Cuesta 3 muescas.",
+    "long": "Fortalece al portador, aumentando el daño que inflige con el aguijón. Este amuleto es irrompible.\n(Versión mejorada de 'Fuerza Frágil').",
+    "stats": {
+      "Coste": "3 Muescas",
+      "Efecto": "Multiplica el daño del aguijón por 1.5x.",
+      "Ubicación": "Mejorado desde 'Fuerza Frágil' por Comepiernas Divina a cambio de 15000 Geo."
+    },
+    "related": ["fuerza-fragil", "comepiernas-divina"]
+  },
+  {
+    "id": "maestro-de-esprints",
+    "name": "Maestro de Esprints",
+    "type": "Amuleto",
+    "tags": ["movimiento", "utilidad", "barato"],
+    "image": "assets/images/amuletos/maestro-de-esprints.png",
+    "short": "Permite al portador correr más rápido. Cuesta 1 muesca.",
+    "long": "Otorga la habilidad de correr más rápido. Muy útil para explorar Hallownest y para esquivar en combate.",
+    "stats": {
+      "Coste": "1 Muesca",
+      "Efecto": "Aumenta la velocidad de movimiento en un 20%.",
+      "Ubicación": "Comprado a Sly en Bocasucia por 400 Geo, después de encontrar la Llave del Tendero."
+    },
+    "related": ["sly", "capa-de-alas-de-polilla"]
+  },
+  {
+    "id": "nido-de-gusanos",
+    "name": "Nido de Gusanos",
+    "type": "Amuleto",
+    "tags": ["curacion", "alma", "utilidad"],
+    "image": "assets/images/amuletos/nido-de-gusanos.png",
+    "short": "Genera pequeñas criaturas de ALMA al recibir daño. Cuesta 3 muescas.",
+    "long": "Un amuleto vivo que reacciona al dolor. Al recibir daño, libera una pequeña criatura de ALMA que buscará y atacará a los enemigos cercanos.",
+    "stats": {
+      "Coste": "3 Muescas",
+      "Efecto": "Genera 3 larvas (9 de daño total) al recibir daño.",
+      "Ubicación": "Cañón de la Niebla, en una habitación oculta que requiere la Lágrima de Isma o el Corazón de Cristal."
+    },
+    "related": ["fogs-canyon", "cancion-de-larvas"]
+  },
+  {
+    "id": "cancion-de-larvas",
+    "name": "Canción de Larvas",
+    "type": "Amuleto",
+    "tags": ["alma", "utilidad", "barato"],
+    "image": "assets/images/amuletos/cancion-de-larvas.png",
+    "short": "Otorga ALMA al portador cuando recibe daño. Cuesta 1 muesca.",
+    "long": "Un amuleto que contiene la gratitud de las larvas liberadas. Otorga una pequeña cantidad de ALMA al recibir daño.",
+    "stats": {
+      "Coste": "1 Muesca",
+      "Efecto": "Gana 15 ALMA al recibir daño.",
+      "Ubicación": "Recompensa del Padre Larva en Cruces Olvidados tras rescatar a 10 larvas."
+    },
+    "related": ["grubfather", "forgotten-crossroads"]
+  },
+  {
+    "id": "coraza-de-baldur",
+    "name": "Coraza de Baldur",
+    "type": "Amuleto",
+    "tags": ["defensa", "curacion", "utilidad"],
+    "image": "assets/images/amuletos/coraza-de-baldur.png",
+    "short": "Protege al portador con un escudo mientras se concentra (cura). Cuesta 2 muescas.",
+    "long": "Una coraza tallada de la cáscara de un Baldur. Protege al portador de los ataques mientras concentra ALMA para curarse.",
+    "stats": {
+      "Coste": "2 Muescas",
+      "Efecto": "Bloquea hasta 4 golpes mientras te curas.",
+      "Ubicación": "Sendero Verde, en un cofre al suroeste de la zona, protegido por Baldurs."
+    },
+    "related": ["greenpath", "concentracion-rapida"]
+  },
+  {
+    "id": "concentracion-rapida",
+    "name": "Concentración Rápida",
+    "type": "Amuleto",
+    "tags": ["curacion", "utilidad", "caro"],
+    "image": "assets/images/amuletos/concentracion-rapida.png",
+    "short": "Reduce a la mitad el tiempo necesario para curarse. Cuesta 3 muescas.",
+    "long": "Un amuleto que permite al portador concentrar ALMA mucho más rápido, permitiendo curarse en medio del combate.",
+    "stats": {
+      "Coste": "3 Muescas",
+      "Efecto": "Reduce el tiempo de curación de 1 segundo a 0.66 segundos.",
+      "Ubicación": "Tierras de Descanso, en una cueva secreta bajo la Estación del Ciervo, comprada a Salubra."
+    },
+    "related": ["salubra", "resting-grounds"]
+  },
+  {
+    "id": "marca-de-orgullo",
+    "name": "Marca de Orgullo",
+    "type": "Amuleto",
+    "tags": ["aguijon", "combate", "alcance"],
+    "image": "assets/images/amuletos/marca-de-orgullo.png",
+    "short": "Aumenta en gran medida el alcance del aguijón. Cuesta 3 muescas.",
+    "long": "Un amuleto que simboliza el orgullo de la tribu Mantis. Aumenta el alcance del aguijón, permitiendo atacar a los enemigos desde una distancia más segura.",
+    "stats": {
+      "Coste": "3 Muescas",
+      "Efecto": "Aumenta el alcance del aguijón en un 25%.",
+      "Ubicación": "Aldea Mantis (Baldíos Fúngicos), como recompensa por derrotar a las Hermanas de la Mantis."
+    },
+    "related": ["mantis-lords", "fungal-wastes", "largoaguijon"]
+  },
+  {
+    "id": "largoaguijon",
+    "name": "Largoaguijón",
+    "type": "Amuleto",
+    "tags": ["aguijon", "combate", "alcance"],
+    "image": "assets/images/amuletos/largoaguijon.png",
+    "short": "Aumenta ligeramente el alcance del aguijón. Cuesta 2 muescas.",
+    "long": "Aumenta el alcance del aguijón, permitiendo golpear a los enemigos desde un poco más lejos.",
+    "stats": {
+      "Coste": "2 Muescas",
+      "Efecto": "Aumenta el alcance del aguijón en un 15%.",
+      "Ubicación": "Comprado a Salubra en Tierras de Descanso por 300 Geo."
+    },
+    "related": ["salubra", "marca-de-orgullo"]
+  }
+]

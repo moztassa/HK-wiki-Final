@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Interactivo - Wiki de Hollow Knight</title>
+    <meta name="description" content="Explora el mapa interactivo de Hallownest.">
+    
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/app.js" defer></script>
+    <script src="../js/map.js" defer></script>
+</head>
+<body id="page-map">
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo" aria-label="Inicio - Wiki de Hollow Knight">HK Wiki</a>
+            
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <svg viewBox="0 0 100 80" width="24" height="24" fill="currentColor"><rect width="100" height="15" rx="8"></rect><rect y="35" width="100" height="15" rx="8"></rect><rect y="70" width="100" height="15" rx="8"></rect></svg>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="jefes.html">Jefes</a></li>
+                    <li><a href="amuletos.html">Amuletos</a></li>
+                    <li><a href="hechizos.html">Hechizos</a></li>
+                    <li><a href="habilidades.html">Habilidades</a></li>
+                    <li><a href="mapas.html" class="active">Mapa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                </div>
+        </div>
+    </header>
+
+    
+    <main class="map-layout-container">
+
+        <div class="map-viewport" id="map-viewport">
+            
+            <div class="map-transform-wrapper" id="map-transform-wrapper">
+                </div>
+            
+            <div class="map-controls">
+                <button id="map-zoom-in" aria-label="Acercar">+</button>
+                <button id="map-zoom-out" aria-label="Alejar">-</button>
+                <button id="map-reset" aria-label="Restablecer vista">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v5h-2zm0 7h2v2h-2z"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <aside class="map-info-panel hidden" id="map-info-panel">
+            <button class="map-info-close" id="map-info-close-btn" aria-label="Cerrar modal">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            
+            <div class="animated-decoration-wrapper map-panel-anim">
+                <video class="animated-decoration" autoplay loop muted playsinline>
+                    <source src="../assets/videos/map-bg.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="map-info-content">
+                <h2 id="map-info-title"></h2>
+                <p id="map-info-description"></p>
+                <div id="map-info-links">
+                    </div>
+            </div>
+        </aside>
+
+    </main>
+    
+    <div class="modal-overlay hidden" id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Resultados de Búsqueda</h3>
+                <button class="modal-close" id="modal-close-btn" aria-label="Cerrar modal">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body-content">
+                </div>
+        </div>
+    </div>
+
+    <template id="card-template">
+        <article class="card" data-card-id="">
+            <div class="card-image-placeholder"></div>
+            <div class="card-content">
+                <header class="card-header">
+                    <h3 class="card-title"></h3>
+                    <button class="favorite-toggle" aria-label="Marcar como favorito">
+                        <svg class="heart-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </button>
+                </header>
+                <p class="card-short-desc"></p>
+                <div class="card-tags"></div>
+            </div>
+        </article>
+    </template>
+    
+    <template id="detail-template">
+        <div class="detail-view">
+            <div class="detail-header">
+                <img src="" alt="" class="detail-image">
+                <div class="detail-header-info">
+                    <h2 class="detail-name"></h2>
+                    <h4 class="detail-type"></h4>
+                    <div class="detail-tags"></div>
+                </div>
+            </div>
+            <div class="detail-body">
+                <section class="detail-section">
+                    <h3>Descripción</h3>
+                    <p class="detail-long"></p>
+                </section>
+                <section class="detail-section" data-section="stats">
+                    <h3>Detalles</h3>
+                    <ul class="detail-stats-list"></ul>
+                </section>
+                <section class="detail-section" data-section="related">
+                    <h3>Relacionado</h3>
+                    <ul class="detail-related-list"></ul>
+                </section>
+                <section class="detail-section" data-section="notes">
+                    <h3>Notas</h3>
+                    <p class="detail-notes"></p>
+                </section>
+            </div>
+        </div>
+    </template>
+    
+</body>
+</html>

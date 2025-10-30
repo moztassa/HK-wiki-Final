@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amuletos - Wiki de Hollow Knight</title>
+    <meta name="description" content="Explora todos los amuletos de Hollow Knight.">
+    
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/app.js" defer></script>
+</head>
+<body id="page-list">
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo" aria-label="Inicio - Wiki de Hollow Knight">HK Wiki</a>
+            
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <svg viewBox="0 0 100 80" width="24" height="24" fill="currentColor"><rect width="100" height="15" rx="8"></rect><rect y="35" width="100" height="15" rx="8"></rect><rect y="70" width="100" height="15" rx="8"></rect></svg>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="jefes.html">Jefes</a></li>
+                    <li><a href="amuletos.html" class="active">Amuletos</a></li>
+                    <li><a href="hechizos.html">Hechizos</a></li>
+                    <li><a href="habilidades.html">Habilidades</a></li>
+                    <li><a href="mapas.html">Mapa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <form class="search-form" id="global-search-form" role="search">
+                    <input type="search" id="global-search-input" placeholder="Buscar..." aria-label="Buscar en toda la wiki">
+                    <button type="submit" aria-label="Buscar">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </form>
+                </div>
+        </div>
+    </header>
+
+    <header class="page-header" id="amuletos-header">
+        <div class="container">
+            <h1>Amuletos</h1>
+            <p>Poderes especiales para equipar en tu viaje.</p>
+        </div>
+    </header>
+
+    <main class="page-layout-container container">
+        
+        <aside class="sidebar-filters">
+            <h2>Filtros</h2>
+            <div class="filter-group">
+                <label for="filter-text">Filtrar por nombre:</label>
+                <input type="text" id="filter-text" placeholder="Ej: Corte Rápido">
+            </div>
+            <div class="filter-group">
+                <label>Filtrar por tags:</label>
+                <div id="filter-tags-container">
+                    </div>
+            </div>
+
+            <div class="animated-decoration-wrapper">
+                <video class="animated-decoration" autoplay loop muted playsinline>
+                    <source src="../assets/videos/amuletos-bg.mp4" type="video/mp4">
+                </video>
+            </div>
+        </aside>
+
+        <section class="content-grid-wrapper">
+            <div class="grid-container" id="content-grid" data-source="../data/amuletos.json">
+                <p>Cargando amuletos...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Proyecto "Wiki Mejorada" de Hollow Knight. Creado sin frameworks.</p>
+          
+        </div>
+    </footer>
+
+    <div class="modal-overlay hidden" id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Resultados de Búsqueda</h3>
+                <button class="modal-close" id="modal-close-btn" aria-label="Cerrar modal">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body-content"></div>
+        </div>
+    </div>
+
+    <template id="card-template">
+        <article class="card" data-card-id="">
+            <div class="card-image-placeholder"></div>
+            <div class="card-content">
+                <header class="card-header">
+                    <h3 class="card-title"></h3>
+                    <button class="favorite-toggle" aria-label="Marcar como favorito">
+                        <svg class="heart-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </button>
+                </header>
+                <p class="card-short-desc"></p>
+                <div class="card-tags"></div>
+            </div>
+        </article>
+    </template>
+    <template id="detail-template">
+        <div class="detail-view">
+            <div class="detail-header">
+                <img src="" alt="" class="detail-image">
+                <div class="detail-header-info">
+                    <h2 class="detail-name"></h2>
+                    <h4 class="detail-type"></h4>
+                    <div class="detail-tags"></div>
+                </div>
+            </div>
+            <div class="detail-body">
+                <section class="detail-section">
+                    <h3>Descripción</h3>
+                    <p class="detail-long"></p>
+                </section>
+                <section class="detail-section" data-section="stats">
+                    <h3>Detalles</h3>
+                    <ul class="detail-stats-list"></ul>
+                </section>
+                <section class="detail-section" data-section="related">
+                    <h3>Relacionado</h3>
+                    <ul class="detail-related-list"></ul>
+                </section>
+                <section class="detail-section" data-section="notes">
+                    <h3>Notas</h3>
+                    <p class="detail-notes"></p>
+                </section>
+            </div>
+        </div>
+    </template>
+
+</body>
+</html>

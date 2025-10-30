@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Wiki de Hollow Knight</title>
+    <meta name="description" content="Panel de administración local para editar datos de la wiki.">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/ui.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+<body id="page-admin">
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="Inicio - Wiki de Hollow Knight">HK Wiki</a>
+            
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <svg viewBox="0 0 100 80" width="24" height="24" fill="currentColor"><rect width="100" height="15" rx="8"></rect><rect y="35" width="100" height="15" rx="8"></rect><rect y="70" width="100" height="15" rx="8"></rect></svg>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="pages/personajes.html">Personajes</a></li>
+                    <li><a href="pages/jefes.html">Jefes</a></li>
+                    <li><a href="pages/amuletos.html">Amuletos</a></li>
+                    <li><a href="pages/hechizos.html">Hechizos</a></li>
+                    <li><a href="pages/habilidades.html">Habilidades</a></li>
+                    <li><a href="pages/mapas.html">Mapa</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                </div>
+        </div>
+    </header>
+
+    <main class="container admin-panel">
+        <h1>Panel de Administración Local</h1>
+        <p>Este panel te permite cargar, editar y exportar los archivos JSON de datos de la wiki. El proceso es 100% local en tu navegador.</p>
+        
+        <div class="admin-controls">
+            <div class="control-group">
+                <label for="json-file-select">1. Selecciona un archivo de datos:</label>
+                <select id="json-file-select">
+                    <option value="">-- Elige un archivo --</option>
+                    <option value="data/overview.json">Actualizaciones (overview.json)</option>
+                    <option value="data/characters.json">Personajes (characters.json)</option>
+                    <option value="data/bosses.json">Jefes (bosses.json)</option>
+                    <option value="data/amuletos.json">Amuletos (amuletos.json)</option>
+                    <option value="data/hechizos.json">Hechizos (hechizos.json)</option>
+                    <option value="data/habilidades.json">Habilidades (habilidades.json)</option>
+                    <option value="data/areas.json">Áreas (areas.json)</option>
+                    <option value="data/map-data.json">Datos del Mapa (map-data.json)</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="json-editor">2. Edita el contenido (debe ser JSON válido):</label>
+                <textarea id="json-editor" rows="25" placeholder="El contenido del JSON aparecerá aquí..."></textarea>
+                <div id="json-status"></div>
+            </div>
+
+            <div class="control-group">
+                <button id="export-json-btn" disabled>3. Exportar JSON Modificado</button>
+            </div>
+        </div>
+        
+        <div class="admin-instructions">
+            <h3>Cómo funciona:</h3>
+            <ol>
+                <li>Selecciona el archivo JSON que quieres editar.</li>
+                <li>El contenido se cargará en el editor de texto.</li>
+                <li>Realiza tus cambios. Asegúrate de que el resultado siga siendo un JSON válido.</li>
+                <li>Haz clic en "Exportar JSON Modificado".</li>
+                <li>Tu navegador descargará el archivo (ej. `characters.json`).</li>
+                <li>**Importante:** Debes **reemplazar manualmente** el archivo antiguo en la carpeta `/data/` de tu proyecto con el archivo que acabas de descargar.</li>
+            </ol>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Proyecto "Wiki Mejorada" de Hollow Knight. Creado sin frameworks.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

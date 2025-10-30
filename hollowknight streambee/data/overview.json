@@ -1,0 +1,29 @@
+{
+  "updates": [
+    {
+      "date": "2025-10-31",
+      "entry": "¡Nueva sección 'Habilidades' añadida con todas las mejoras de movimiento!"
+    },
+    {
+      "date": "2025-10-30",
+      "entry": "Nueva sección 'Hechizos' añadida. Hechizos integrados en el mapa."
+    },
+    {
+      "date": "2025-10-30",
+      "entry": "Rediseño visual. Añadida la nueva sección de Amuletos."
+    },
+    {
+      "date": "2025-10-29",
+      "entry": "Lanzamiento de la Wiki (Jefes y Personajes)."
+    }
+  ],
+  "allDataFiles": [
+    "data/characters.json",
+    "data/bosses.json",
+    "data/map-data.json",
+    "data/amuletos.json",
+    "data/areas.json",
+    "data/hechizos.json",
+    "data/habilidades.json" 
+  ]
+}

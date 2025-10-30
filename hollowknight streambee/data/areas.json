@@ -1,0 +1,209 @@
+[
+  {
+    "id": "dirtmouth",
+    "name": "Bocasucia",
+    "type": "Zona",
+    "tags": ["ciudad", "seguro", "comercio"],
+    "image": "assets/images/areas/dirtmouth.png",
+    "short": "Un pueblo fantasma sobre las ruinas de Hallownest.",
+    "long": "Bocasucia es un tranquilo y desolado pueblo ubicado directamente sobre la entrada a Hallownest. Sirve como un hub central para el Caballero, ofreciendo tiendas, una posada y la oportunidad de interactuar con varios NPCs clave.",
+    "related_links": [
+      {"text": "Iselda (Vendedora)", "ref_id": "iselda"},
+      {"text": "Cornifer (Cartógrafo)", "ref_id": "cornifer"},
+      {"text": "Anciano (NPC)", "ref_id": "elderbug"},
+      {"text": "Amuleto: Brújula Caprichosa", "ref_id": "brujula-caprichosa"},
+      {"text": "Amuleto: Maestro de Esprints", "ref_id": "maestro-de-esprints"}
+    ]
+  },
+  {
+    "id": "forgotten-crossroads",
+    "name": "Cruces Olvidados",
+    "type": "Zona",
+    "tags": ["conexión", "infección", "peligroso"],
+    "image": "assets/images/areas/forgotten-crossroads.png",
+    "short": "El corazón de Hallownest, ahora afectado por la infección.",
+    "long": "Los Cruces Olvidados son la primera gran área que el Caballero explora, conectando a muchas otras regiones. Inicialmente un lugar relativamente seguro, se infecta a medida que avanza el juego, volviéndose más hostil y peligrosa.",
+    "related_links": [
+      {"text": "Falso Caballero (Jefe)", "ref_id": "false-knight"},
+      {"text": "Madre Gruz (Jefe)", "ref_id": "gruz-mother"},
+      {"text": "Hechizo: Espíritu Vengativo", "ref_id": "espiritu-vengativo"},
+      {"text": "Amuleto: Receptáculo de Alma", "ref_id": "receptaculo-de-alma"},
+      {"text": "Amuleto: Canción de Larvas", "ref_id": "cancion-de-larvas"}
+    ]
+  },
+  {
+    "id": "greenpath",
+    "name": "Sendero Verde",
+    "type": "Zona",
+    "tags": ["jungla", "exuberante", "primeros-pasos"],
+    "image": "assets/images/areas/greenpath.png",
+    "short": "Un vibrante oasis de vida salvaje, lleno de peligros.",
+    "long": "Sendero Verde es una exuberante y verde extensión, habitada por insectos que se han adaptado a un ecosistema de crecimiento rápido. Es aquí donde el Caballero se encuentra por primera vez con Hornet y aprende las mecánicas básicas de combate.",
+    "related_links": [
+      {"text": "Hornet (Jefe)", "ref_id": "hornet"},
+      {"text": "Habilidad: Capa de Alas de Polilla", "ref_id": "capa-de-alas-de-polilla"},
+      {"text": "Amuleto: Coraza de Baldur", "ref_id": "coraza-de-baldur"}
+    ]
+  },
+  {
+    "id": "fungal-wastes",
+    "name": "Baldíos Fúngicos",
+    "type": "Zona",
+    "tags": ["setas", "misterioso", "conectado"],
+    "image": "assets/images/areas/fungal-wastes.png",
+    "short": "Tierras extrañas cubiertas de setas gigantes y esporas.",
+    "long": "Los Baldíos Fúngicos son una región bioluminiscente llena de hongos gigantes, esporas rebotantes y criaturas adaptadas a este ecosistema único. Sirve como cruce de caminos hacia el Santuario de Almas, los Jardines de la Reina y Nido Profundo.",
+    "related_links": [
+      {"text": "Hermanas de la Mantis (Jefe)", "ref_id": "mantis-lords"},
+      {"text": "Habilidad: Garra de Mantis", "ref_id": "garra-de-mantis"},
+      {"text": "Amuleto: Marca de Orgullo", "ref_id": "marca-de-orgullo"}
+    ]
+  },
+  {
+    "id": "city-of-tears",
+    "name": "Ciudad de Lágrimas",
+    "type": "Zona",
+    "tags": ["capital", "lluvia", "triste"],
+    "image": "assets/images/areas/city-of-tears.png",
+    "short": "La majestuosa, pero melancólica capital de Hallownest.",
+    "long": "La Ciudad de Lágrimas es la capital caída de Hallownest, perpetuamente bañada por la lluvia. Sus grandes edificios y majestuosas estructuras son un testimonio del esplendor pasado del reino, ahora sumido en la melancolía y la infección.",
+    "related_links": [
+      {"text": "Maestro de Almas (Jefe)", "ref_id": "soul-master"},
+      {"text": "Hechizo: Salto Desolador", "ref_id": "salto-desolador"},
+      {"text": "Hechizo: Alma Sombría", "ref_id": "alma-sombria"},
+      {"text": "Amuleto: Atrapa-almas", "ref_id": "atrapa-almas"}
+    ]
+  },
+  {
+    "id": "crystal-peak",
+    "name": "Pico Cristalino",
+    "type": "Zona",
+    "tags": ["minas", "cristal", "peligroso", "brillante"],
+    "image": "assets/images/areas/crystal-peak.png",
+    "short": "Antiguas minas de cristal, peligrosas por sus extrañas formaciones.",
+    "long": "El Pico Cristalino es una antigua zona minera, ahora invadida por cristales de crecimiento anormal que son tanto hermosos como letales. Aquí se encuentran algunos de los enemigos más difíciles y se revela parte de la historia del Reino.",
+    "related_links": [
+      {"text": "Guardián de Cristal (Jefe)", "ref_id": "crystal-guardian"},
+      {"text": "Habilidad: Corazón de Cristal", "ref_id": "corazon-de-cristal"},
+      {"text": "Hechizo: Oscuridad Descendente", "ref_id": "oscuridad-descendente"}
+    ]
+  },
+  {
+    "id": "resting-grounds",
+    "name": "Tierras de Descanso",
+    "type": "Zona",
+    "tags": ["cementerio", "espíritus", "paz"],
+    "image": "assets/images/areas/resting-grounds.png",
+    "short": "Un lugar sagrado para los caídos, lleno de ecos del pasado.",
+    "long": "Las Tierras de Descanso son un cementerio sagrado donde los espíritus de los muertos de Hallownest moran en paz. Es una zona de tranquilidad, pero también un lugar crucial para interactuar con los espíritus y aprender sobre la historia del reino a través de los Sueños.",
+    "related_links": [
+      {"text": "La Vidente (NPC)", "ref_id": "seer"},
+      {"text": "Amuleto: Concentración Rápida", "ref_id": "concentracion-rapida"},
+      {"text": "Amuleto: Largoaguijón", "ref_id": "largoaguijon"}
+    ]
+  },
+  {
+    "id": "royal-waterways",
+    "name": "Vías Reales",
+    "type": "Zona",
+    "tags": ["alcantarillas", "subterráneo", "sucio"],
+    "image": "assets/images/areas/royal-waterways.png",
+    "short": "Las laberínticas alcantarillas bajo la Ciudad de Lágrimas.",
+    "long": "Las Vías Reales son el sistema de alcantarillado bajo la Ciudad de Lágrimas, un laberinto oscuro y desagradable lleno de peligros y criaturas extrañas. Es un paso necesario para acceder a otras áreas más profundas de Hallownest.",
+    "related_links": [
+      {"text": "Defensor del Estiércol (Jefe)", "ref_id": "dung-defender"},
+      {"text": "Flukemarm (Jefe)", "ref_id": "flukemarm"},
+      {"text": "Habilidad: Lágrima de Isma", "ref_id": "lagrima-de-isma"}
+    ]
+  },
+  {
+    "id": "deepnest",
+    "name": "Nido Profundo",
+    "type": "Zona",
+    "tags": ["arañas", "oscuro", "miedo", "trampas"],
+    "image": "assets/images/areas/deepnest.png",
+    "short": "Una oscuridad primordial, hogar de arañas y horrores.",
+    "long": "Nido Profundo es una de las áreas más temidas y peligrosas de Hallownest, un laberinto oscuro y opresivo habitado por criaturas arácnidas. La visibilidad es mínima y el sonido constante de las arañas crea una atmósfera de terror.",
+    "related_links": [
+      {"text": "Nosk (Jefe)", "ref_id": "nosk"}
+    ]
+  },
+  {
+    "id": "fogs-canyon",
+    "name": "Cañón de la Niebla",
+    "type": "Zona",
+    "tags": ["niebla", "vegetación", "misterio"],
+    "image": "assets/images/areas/fogs-canyon.png",
+    "short": "Un cañón envuelto en una densa niebla tóxica.",
+    "long": "El Cañón de la Niebla es una región exuberante y misteriosa cubierta por una niebla densa y mortal. Es el hogar de la Colección de Archivos y de algunas criaturas voladoras extrañas. Solo se puede atravesar con seguridad con ciertos amuletos o habilidades.",
+    "related_links": [
+      {"text": "Monomon la Maestra (Soñador)", "ref_id": "monomon"},
+      {"text": "Hechizo: Espectros Aulladores", "ref_id": "espectros-aulladores"},
+      {"text": "Amuleto: Nido de Gusanos", "ref_id": "nido-de-gusanos"}
+    ]
+  },
+  {
+    "id": "queens-gardens",
+    "name": "Jardines de la Reina",
+    "type": "Zona",
+    "tags": ["jardines", "naturaleza", "misterio", "protegido"],
+    "image": "assets/images/areas/queens-gardens.png",
+    "short": "Antiguos jardines reales, ahora un laberinto de vegetación.",
+    "long": "Los Jardines de la Reina son un área exuberante y laberíntica, una vez hermosos, ahora crecidos y abandonados. Están llenos de peligros y secretos, incluyendo la tumba de una figura importante del reino y conexiones a Nido Profundo y las Vías Reales.",
+    "related_links": [
+      {"text": "Señor Traidor (Jefe)", "ref_id": "traitor-lord"}
+    ]
+  },
+  {
+    "id": "howling-cliffs",
+    "name": "Acantilados Aulladores",
+    "type": "Zona",
+    "tags": ["exterior", "viento", "aislado"],
+    "image": "assets/images/areas/howling-cliffs.png",
+    "short": "Los vientos azotadores y desolados acantilados en el extremo occidental de Hallownest.",
+    "long": "Los Acantilados Aulladores son la región más al oeste de Hallownest, caracterizada por sus fuertes vientos y su aislamiento. Es el lugar de nacimiento del Caballero y contiene secretos relacionados con su origen y el Vacío.",
+    "related_links": [
+      {"text": "Gorb (Espíritu de Sueño)", "ref_id": "gorb"}
+    ]
+  },
+  {
+    "id": "kingdoms-edge",
+    "name": "Límites del Reino",
+    "type": "Zona",
+    "tags": ["frontera", "exterior", "colmena", "acantilados"],
+    "image": "assets/images/areas/kingdoms-edge.png",
+    "short": "El borde desolado del reino, con restos de una antigua colmena.",
+    "long": "Los Límites del Reino son la frontera oriental de Hallownest, una región accidentada y expuesta a los elementos. Es el hogar de la Colmena, un lugar vital para la subsistencia de los insectos, y contiene el templo del Aguijón.",
+    "related_links": [
+      {"text": "Hornet Centinela (Jefe)", "ref_id": "hornet-sentinel"},
+      {"text": "Amuleto: Corte Rápido", "ref_id": "corte-rapido"}
+    ]
+  },
+  {
+    "id": "the-hive",
+    "name": "La Colmena",
+    "type": "Zona",
+    "tags": ["secreta", "colmena", "miel", "vital"],
+    "image": "assets/images/areas/the-hive.png",
+    "short": "Una colmena secreta en los Límites del Reino, llena de miel y abejas.",
+    "long": "La Colmena es una zona oculta dentro de los Límites del Reino, donde reside la Queen Vespa y sus súbditos. Es un lugar lleno de miel y enemigos únicos, vital para entender la historia de Hallownest y sus habitantes.",
+    "related_links": [
+      {"text": "Caballero de la Colmena (Jefe)", "ref_id": "hive-knight"}
+    ]
+  },
+  {
+    "id": "ancient-basin",
+    "name": "Cuenca Antigua",
+    "type": "Zona",
+    "tags": ["profundo", "vacio", "origen", "ruinas"],
+    "image": "assets/images/areas/ancient-basin.png",
+    "short": "Una profunda y olvidada zona que guarda los secretos del Vacío.",
+    "long": "La Cuenca Antigua es una de las regiones más profundas y misteriosas de Hallownest, conectada a los orígenes del Caballero y el Vacío. Es un lugar de ruinas, oscuridad y poderosos secretos que revelan la verdad sobre el reino.",
+    "related_links": [
+      {"text": "Receptáculo Roto (Jefe)", "ref_id": "broken-vessel"},
+      {"text": "Habilidad: Alas de Monarca", "ref_id": "alas-de-monarca"},
+      {"text": "Habilidad: Capa Sombría", "ref_id": "capa-sombria"},
+      {"text": "Hechizo: Grito del Abismo", "ref_id": "grito-del-abismo"}
+    ]
+  }
+]

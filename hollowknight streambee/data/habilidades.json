@@ -1,0 +1,88 @@
+[
+  {
+    "id": "capa-de-alas-de-polilla",
+    "name": "Capa de Alas de Polilla",
+    "type": "Habilidad",
+    "tags": ["movimiento", "dash", "esencial"],
+    "image": "assets/images/habilidades/capa-alas-de-polilla.png",
+    "short": "Un deslizamiento rápido (dash) hacia adelante. Puede usarse en el aire.",
+    "long": "Una capa hecha de alas de polilla, que permite al portador deslizarse hacia adelante.\nEsta habilidad es esencial para cruzar grandes huecos y esquivar ataques.",
+    "stats": {
+      "Tipo": "Dash Terrestre y Aéreo",
+      "Mejora": "Capa Sombría",
+      "Ubicación": "Sendero Verde, obtenida después de derrotar a Hornet."
+    },
+    "related": ["greenpath", "hornet", "capa-sombria"]
+  },
+  {
+    "id": "garra-de-mantis",
+    "name": "Garra de Mantis",
+    "type": "Habilidad",
+    "tags": ["movimiento", "escalar", "esencial"],
+    "image": "assets/images/habilidades/garra-de-mantis.png",
+    "short": "Permite al portador escalar paredes y saltar desde ellas.",
+    "long": "Una garra afilada, tradicional de la tribu Mantis. Permite al portador aferrarse a las paredes y saltar desde ellas, abriendo innumerables caminos nuevos.",
+    "stats": {
+      "Tipo": "Escalada de Paredes",
+      "Ubicación": "Aldea Mantis (Baldíos Fúngicos), en la zona noroeste de la aldea."
+    },
+    "related": ["fungal-wastes", "mantis-lords"]
+  },
+  {
+    "id": "corazon-de-cristal",
+    "name": "Corazón de Cristal",
+    "type": "Habilidad",
+    "tags": ["movimiento", "dash-largo", "utilidad"],
+    "image": "assets/images/habilidades/corazon-de-cristal.png",
+    "short": "Un dash horizontal súper rápido y de larga distancia.",
+    "long": "El núcleo de un minero de cristal, lleno de energía. Permite al Caballero cargar un deslizamiento increíblemente rápido y largo.\nEl deslizamiento continúa hasta que choca contra un enemigo o una pared.",
+    "stats": {
+      "Tipo": "Súper Dash",
+      "Ubicación": "Pico Cristalino, en el extremo derecho de la zona, tras una estatua de minero."
+    },
+    "related": ["crystal-peak"]
+  },
+  {
+    "id": "alas-de-monarca",
+    "name": "Alas de Monarca",
+    "type": "Habilidad",
+    "tags": ["movimiento", "doble-salto", "esencial"],
+    "image": "assets/images/habilidades/alas-de-monarca.png",
+    "short": "Permite al portador realizar un segundo salto en el aire.",
+    "long": "Alas etéreas que se despliegan para un segundo impulso en el aire. Esta habilidad es fundamental para alcanzar muchas de las zonas más altas y secretas de Hallownest.",
+    "stats": {
+      "Tipo": "Doble Salto",
+      "Ubicación": "Cuenca Antigua, obtenida después de derrotar al Receptáculo Roto."
+    },
+    "related": ["ancient-basin", "broken-vessel"]
+  },
+  {
+    "id": "capa-sombria",
+    "name": "Capa Sombría",
+    "type": "Habilidad",
+    "tags": ["movimiento", "dash", "mejora", "invencibilidad"],
+    "image": "assets/images/habilidades/capa-sombria.png",
+    "short": "Mejora el dash, permitiendo atravesar enemigos y ataques de sombra.",
+    "long": "Una capa imbuida con el poder del Vacío. Permite al portador deslizarse a través de los enemigos y sus ataques sin recibir daño. Tiene un breve tiempo de recarga.",
+    "stats": {
+      "Tipo": "Dash de Sombra (Invencible)",
+      "Recarga": "1.5 segundos",
+      "Ubicación": "El Abismo. Se obtiene en la estatua del Mar de Vacío en el extremo derecho."
+    },
+    "related": ["capa-de-alas-de-polilla", "the-abyss"]
+  },
+  {
+    "id": "lagrima-de-isma",
+    "name": "Lágrima de Isma",
+    "type": "Habilidad",
+    "tags": ["utilidad", "proteccion", "acido"],
+    "image": "assets/images/habilidades/lagrima-de-isma.png",
+    "short": "Otorga inmunidad al daño por ácido.",
+    "long": "Una lágrima nutritiva derramada por Isma, un ser antiguo. Al absorberla, el Caballero gana la habilidad de nadar en los lagos de ácido de Hallownest sin recibir daño.",
+    "stats": {
+      "Tipo": "Inmunidad al Ácido",
+      "Ubicación": "Arboleda de Isma (Vías Reales), protegida por centinelas y un entorno peligroso."
+    },
+    "related": ["royal-waterways", "queens-gardens"]
+  }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+     width="1200" height="900" 
+     viewBox="0 0 1200 900" 
+     style="background-color: #1c1c22;">
+    
+    <style>
+        .map-area-path {
+            fill: #121216;
+            stroke: #2a2a33;
+            stroke-width: 2;
+        }
+        .map-area-text {
+            fill: #888;
+            font-family: 'Cinzel', serif;
+            font-size: 24px;
+            text-anchor: middle;
+            pointer-events: none;
+        }
+    </style>
+
+    <rect class="map-area-path" x="400" y="100" width="400" height="150" rx="10" />
+    <text class="map-area-text" x="600" y="180">Bocasucia (Superficie)</text>
+
+    <rect class="map-area-path" x="450" y="260" width="300" height="250" rx="10" />
+    <text class="map-area-text" x="600" y="400">Cruce Olvidado</text>
+    
+    <rect class="map-area-path" x="100" y="300" width="340" height="300" rx="10" />
+    <text class="map-area-text" x="270" y="460">Sendero Verde</text>
+
+    <path d="M 500 250 Q 550 300 550 350" stroke="#333" stroke-width="3" fill="none" />
+    <path d="M 450 380 Q 400 400 380 420" stroke="#333" stroke-width="3" fill="none" />
+    
+    <g id="map-markers-group"></g>
+    
+</svg>

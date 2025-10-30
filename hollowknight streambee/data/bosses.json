@@ -1,0 +1,184 @@
+[
+  {
+    "id": "false-knight",
+    "name": "Falso Caballero",
+    "type": "Jefe",
+    "tags": ["jefe", "cruce-olvidado", "soñador"],
+    "image": "assets/images/bosses/false-knight.png",
+    "short": "Un gusano que robó la armadura de un Gran Caballero de Hallownest.",
+    "long": "Encontrado en los Cruces Olvidados, el Falso Caballero es en realidad un pequeño gusano que pilota una enorme armadura robada. Protege un tesoro de Geo y guarda el Amuleto Furia del Caído.",
+    "stats": {
+      "Salud": "210 (Varía por fases)",
+      "Recompensa": "150 Geo, Emblema de la Ciudad"
+    },
+    "related": ["forgotten-crossroads", "vengeful-spirit"]
+  },
+  {
+    "id": "gruz-mother",
+    "name": "Madre Gruz",
+    "type": "Mini-Jefe",
+    "tags": ["mini-jefe", "cruce-olvidado", "coliseo"],
+    "image": "assets/images/bosses/gruz-mother.png",
+    "short": "Una enorme y corpulenta mosca que genera crías al morir.",
+    "long": "La Madre Gruz es un jefe opcional encontrado en los Cruces Olvidados. Es lenta pero golpea fuerte y, al ser derrotada, libera una horda de sus crías (Gruzzers).",
+    "stats": {
+      "Salud": "110",
+      "Recompensa": "20 Geo"
+    },
+    "related": ["forgotten-crossroads"]
+  },
+  {
+    "id": "mantis-lords",
+    "name": "Hermanas de la Mantis",
+    "type": "Jefe",
+    "tags": ["jefe", "baldio-fungico", "respeto"],
+    "image": "assets/images/bosses/mantis.png",
+    "short": "Las líderes de la Aldea Mantis. Un combate de honor.",
+    "long": "Las tres hermanas que gobiernan la Aldea Mantis. Desafían al Caballero a un combate rápido y ágil. Si las derrota, ganará su respeto y acceso a Nido Profundo.",
+    "stats": {
+      "Salud": "210 (Fase 1), 312 (Fase 2)",
+      "Recompensa": "Amuleto Marca de Orgullo"
+    },
+    "related": ["fungal-wastes", "deepnest"]
+  },
+  {
+    "id": "soul-master",
+    "name": "Maestro de Almas",
+    "type": "Jefe",
+    "tags": ["jefe", "ciudad-de-lagrimas", "hechizo"],
+    "image": "assets/images/bosses/maestro.png",
+    "short": "El líder del Santuario de Almas, obsesionado con el ALMA.",
+    "long": "Un hechicero poderoso que experimentó con el ALMA para intentar salvar a Hallownest, pero fue corrompido por ella. Su derrota otorga el hechizo Salto Desolador.",
+    "stats": {
+      "Salud": "278 (Fase 1), 110 (Fase 2)",
+      "Recompensa": "Hechizo Salto Desolador"
+    },
+    "related": ["city-of-tears", "salto-desolador"]
+  },
+  {
+    "id": "crystal-guardian",
+    "name": "Guardián de Cristal",
+    "type": "Jefe",
+    "tags": ["jefe", "pico-cristalino", "banca"],
+    "image": "assets/images/bosses/cristal.png",
+    "short": "Un minero infectado por los cristales, guarda una banca.",
+    "long": "Un antiguo minero de Hallownest, ahora consumido por la luz de los cristales. Dispara rayos láser desde su cuerpo. Hay una segunda versión (Guardián Enfurecido) más difícil.",
+    "stats": {
+      "Salud": "280",
+      "Recompensa": "Una banca"
+    },
+    "related": ["crystal-peak"]
+  },
+  {
+    "id": "dung-defender",
+    "name": "Defensor del Estiércol",
+    "type": "Jefe",
+    "tags": ["jefe", "vias-reales", "defensor"],
+    "image": "assets/images/bosses/defensor.png",
+    "short": "Un alegre y honorable guerrero escarabajo que protege las Vías Reales.",
+    "long": "Ogrim, conocido como el Defensor del Estiércol, es uno de los 5 Grandes Caballeros de Hallownest. Aunque ahora vive en las alcantarillas, mantiene su honor y protege el Sello del Rey.",
+    "stats": {
+      "Salud": "700",
+      "Recompensa": "Amuleto Emblema del Defensor"
+    },
+    "related": ["royal-waterways"]
+  },
+  {
+    "id": "flukemarm",
+    "name": "Flukemarm",
+    "type": "Mini-Jefe",
+    "tags": ["mini-jefe", "vias-reales", "asqueroso"],
+    "image": "assets/images/bosses/fluke.png",
+    "short": "La madre de todas las Flukes, oculta en las Vías Reales.",
+    "long": "Una criatura grotesca y estacionaria que genera Flukefeys continuamente. Es un jefe opcional que guarda el amuleto Alma de Fluke.",
+    "stats": {
+      "Salud": "350",
+      "Recompensa": "Amuleto Alma de Fluke"
+    },
+    "related": ["royal-waterways"]
+  },
+  {
+    "id": "nosk",
+    "name": "Nosk",
+    "type": "Jefe",
+    "tags": ["jefe", "nido-profundo", "terror"],
+    "image": "assets/images/bosses/nosk.png",
+    "short": "Un imitador terrorífico que acecha en las profundidades de Nido Profundo.",
+    "long": "Nosk atrae a sus presas imitando la forma de seres queridos o conocidos. Se esconde en una guarida llena de los cuerpos de sus víctimas. Una batalla caótica y aterradora.",
+    "stats": {
+      "Salud": "680",
+      "Recompensa": "Fragmento de Mineral Pálido"
+    },
+    "related": ["deepnest"]
+  },
+  {
+    "id": "traitor-lord",
+    "name": "Señor Traidor",
+    "type": "Jefe",
+    "tags": ["jefe", "jardines-de-la-reina", "traidor", "mantis"],
+    "image": "assets/images/bosses/traidor.png",
+    "short": "El líder de las mantis traidoras que sucumbieron a la Infección.",
+    "long": "El Señor Traidor y su tribu fueron exiliados de la Aldea Mantis por aceptar la Infección. Ahora guarda el camino hacia la Dama Blanca.",
+    "stats": {
+      "Salud": "800",
+      "Recompensa": "Acceso a la Dama Blanca"
+    },
+    "related": ["queens-gardens"]
+  },
+  {
+    "id": "gorb",
+    "name": "Gorb",
+    "type": "Jefe (Sueño)",
+    "tags": ["jefe", "sueño", "acantilados-aulladores"],
+    "image": "assets/images/bosses/gorb.png",
+    "short": "¡Soy Gorb! ¡La Gran Mente!",
+    "long": "Un espíritu de sueño encontrado en los Acantilados Aulladores. Se cree una deidad y ataca con un círculo de lanzas.",
+    "stats": {
+      "Salud": "200",
+      "Recompensa": "100 de Esencia"
+    },
+    "related": ["howling-cliffs"]
+  },
+  {
+    "id": "hornet-sentinel",
+    "name": "Hornet (Centinela)",
+    "type": "Jefe",
+    "tags": ["jefe", "limites-del-reino", "aguijon-del-rey"],
+    "image": "assets/images/bosses/hornet-sen.png",
+    "short": "Segunda batalla contra Hornet, mucho más rápida y difícil.",
+    "long": "Hornet protege la Marca del Rey en los Límites del Reino. En esta batalla, demuestra todo su poder, usando trampas de pinchos y un ataque de área.",
+    "stats": {
+      "Salud": "700",
+      "Recompensa": "Marca del Rey"
+    },
+    "related": ["kingdoms-edge", "hornet", "the-abyss"]
+  },
+  {
+    "id": "hive-knight",
+    "name": "Caballero de la Colmena",
+    "type": "Jefe",
+    "tags": ["jefe", "la-colmena", "lealtad"],
+    "image": "assets/images/bosses/colmena.png",
+    "short": "El protector leal de la Reina de la Colmena.",
+    "long": "Un caballero abeja increíblemente leal que protege el cuerpo durmiente de su Reina. Lucha con ataques de aguijón y abejas explosivas.",
+    "stats": {
+      "Salud": "800",
+      "Recompensa": "Amuleto Sangre de Colmena"
+    },
+    "related": ["the-hive"]
+  },
+  {
+    "id": "broken-vessel",
+    "name": "Receptáculo Roto",
+    "type": "Jefe",
+    "tags": ["jefe", "cuenca-antigua", "receptaculo"],
+    "image": "assets/images/bosses/roto.png",
+    "short": "Los restos de un Receptáculo, reanimado por la Infección.",
+    "long": "Encontrado en la Cuenca Antigua, este Receptáculo fallido es un eco del pasado del Caballero. Está completamente poseído por la Infección y protege el camino a las Alas de Monarca.",
+    "stats": {
+      "Salud": "525",
+      "Recompensa": "Alas de Monarca (Doble Salto)"
+    },
+    "related": ["ancient-basin", "alas-de-monarca"]
+  }
+]

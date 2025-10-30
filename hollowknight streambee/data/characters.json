@@ -1,0 +1,98 @@
+[
+  {
+    "id": "the-knight",
+    "name": "El Caballero",
+    "type": "Protagonista",
+    "tags": ["protagonista", "receptáculo", "portador-aguijón"],
+    "image": "assets/images/personajes/caballero.png",
+    "short": "El protagonista silencioso. Un Receptáculo que llega a Hallownest.",
+    "long": "El Caballero es el personaje jugable en Hollow Knight. Es un Receptáculo, un ser creado a partir del Vacío, con el propósito de contener la Infección. Llega a Hallownest atraído por algo que no recuerda, listo para explorar el reino caído.",
+    "stats": {
+      "Salud": "Empieza con 5 máscaras",
+      "Aguijón": "Arma principal"
+    },
+    "related": ["hornet", "hollow-knight"]
+  },
+  {
+    "id": "hornet",
+    "name": "Hornet",
+    "type": "NPC / Jefe",
+    "tags": ["antagonista", "aliado", "jefe", "tejedora"],
+    "image": "assets/images/personajes/hornet.png",
+    "short": "La protectora de Hallownest. Una hábil guerrera armada con aguja e hilo.",
+    "long": "Hornet es la 'hija' de Herrah la Bestia, una de las Soñadoras, y el Rey Pálido. Es una guerrera ágil que pone a prueba al Caballero en múltiples ocasiones, pero que también busca proteger los restos del reino.",
+    "stats": {
+      "Arma": "Aguja e Hilo",
+      "Hogar": "Nido Profundo (origen)"
+    },
+    "related": ["the-knight", "hollow-knight", "deepnest", "herrah"]
+  },
+  {
+    "id": "iselda",
+    "name": "Iselda",
+    "type": "NPC / Vendedor",
+    "tags": ["vendedor", "bocasucia", "mapas"],
+    "image": "assets/images/personajes/iselda.png",
+    "short": "Vende mapas, plumas y otros útiles de cartografía en Bocasucia.",
+    "long": "Iselda es la esposa de Cornifer. Se asentó en Bocasucia y abrió una tienda donde vende los mapas que su marido dibuja, además de mejoras como la Pluma y marcadores para el mapa.",
+    "stats": {
+      "Ubicación": "Bocasucia",
+      "Vende": "Pluma, Marcadores de Mapa, Mapas de zonas"
+    },
+    "related": ["cornifer", "dirtmouth"]
+  },
+  {
+    "id": "cornifer",
+    "name": "Cornifer",
+    "type": "NPC / Vendedor",
+    "tags": ["vendedor", "bocasucia", "mapas", "explorador"],
+    "image": "assets/images/personajes/cornifer.png",
+    "short": "El cartógrafo que tararea y se pierde por Hallownest.",
+    "long": "Cornifer es un explorador obsesionado con cartografiar Hallownest. Se le puede encontrar en cada nueva área, tarareando. Si lo encuentras, te venderá un mapa parcial de esa zona.",
+    "stats": {
+      "Ubicación": "Todas las zonas (la primera vez)",
+      "Vende": "Mapas de zonas"
+    },
+    "related": ["iselda", "dirtmouth"]
+  },
+  {
+    "id": "elderbug",
+    "name": "Anciano",
+    "type": "NPC",
+    "tags": ["npc", "bocasucia", "guia"],
+    "image": "assets/images/personajes/elder.png",
+    "short": "El primer y más viejo habitante de Bocasucia.",
+    "long": "El Anciano es el primer NPC que el Caballero conoce. Recibe a los viajeros en Bocasucia y ofrece consejos, guía y un poco de contexto sobre el reino caído.",
+    "stats": {
+      "Ubicación": "Bocasucia"
+    },
+    "related": ["dirtmouth"]
+  },
+  {
+    "id": "seer",
+    "name": "La Vidente",
+    "type": "NPC / Vendedor",
+    "tags": ["npc", "vendedor", "esencia", "sueños"],
+    "image": "assets/images/personajes/seer.png",
+    "short": "La última de las polillas; guardiana del Aguijón Onírico.",
+    "long": "La Vidente es una polilla anciana que reside en las Tierras de Descanso. Le otorga al Caballero el Aguijón Onírico y le encarga la tarea de recolectar Esencia, ofreciendo recompensas a cambio.",
+    "stats": {
+      "Ubicación": "Tierras de Descanso",
+      "Recompensa por Esencia": "Sello de Hallownest, Fragmento de Máscara, etc."
+    },
+    "related": ["resting-grounds", "dream-nail"]
+  },
+  {
+    "id": "monomon",
+    "name": "Monomon la Maestra",
+    "type": "Personaje (Soñador)",
+    "tags": ["soñador", "historia", "cientifico"],
+    "image": "assets/images/personajes/monomon.png",
+    "short": "Una de los tres Soñadores. Reside en el Cañón de la Niebla.",
+    "long": "Monomon la Maestra es una científica e investigadora, y una de los tres Soñadores que sellaron al Hollow Knight. Reposa en un tanque en los Archivos de la Maestra, protegida por Uumuu.",
+    "stats": {
+      "Ubicación": "Archivos de la Maestra (Cañón de la Niebla)"
+    },
+    "related": ["fogs-canyon", "uumuu", "quirrel"]
+  }
+]

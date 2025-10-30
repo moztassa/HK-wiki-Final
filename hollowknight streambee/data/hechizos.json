@@ -1,0 +1,92 @@
+[
+  {
+    "id": "espiritu-vengativo",
+    "name": "Espíritu Vengativo",
+    "type": "Hechizo",
+    "tags": ["hechizo", "combate", "alma", "proyectil"],
+    "image": "assets/images/hechizos/espiritu-vengativo.png",
+    "short": "Un proyectil de alma que vuela hacia adelante.",
+    "long": "Un hechizo que consume ALMA para lanzar un proyectil de alma concentrada.\nEl espíritu puede atravesar a los enemigos y dañar a múltiples objetivos.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "15",
+      "Ubicación": "Santuario Ancestral (Cruces Olvidados), obtenido del Ancestro Caracol después de derrotar al Falso Caballero."
+    },
+    "related": ["forgotten-crossroads", "alma-sombria"]
+  },
+  {
+    "id": "alma-sombria",
+    "name": "Alma Sombría",
+    "type": "Hechizo Mejorado",
+    "tags": ["hechizo", "combate", "alma", "proyectil", "mejora"],
+    "image": "assets/images/hechizos/alma-sombria.png",
+    "short": "Un poderoso proyectil de alma y Vacío que atraviesa enemigos.",
+    "long": "Conjura un espíritu sombrío que vuela hacia adelante. Más grande y poderoso que el Espíritu Vengativo, inflige más daño y tiene mejor penetración.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "30",
+      "Ubicación": "Santuario de Almas (Ciudad de Lágrimas). Se necesita la Llave Elegante (comprada a Sly) para abrir la puerta cerrada."
+    },
+    "related": ["espiritu-vengativo", "city-of-tears", "sly"]
+  },
+  {
+    "id": "salto-desolador",
+    "name": "Salto Desolador",
+    "type": "Hechizo",
+    "tags": ["hechizo", "combate", "alma", "area"],
+    "image": "assets/images/hechizos/salto-desolador.png",
+    "short": "Un golpe hacia abajo que inflige daño de área.",
+    "long": "Un poderoso hechizo de ALMA que golpea el suelo con fuerza, liberando una onda de choque.\nÚtil para dañar enemigos debajo y romper suelos frágiles.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "25 (impacto) + 15 (onda)",
+      "Ubicación": "Santuario de Almas (Ciudad de Lágrimas), obtenido después de derrotar al Maestro de Almas."
+    },
+    "related": ["city-of-tears", "soul-master", "oscuridad-descendente"]
+  },
+  {
+    "id": "oscuridad-descendente",
+    "name": "Oscuridad Descendente",
+    "type": "Hechizo Mejorado",
+    "tags": ["hechizo", "combate", "alma", "area", "mejora", "invencibilidad"],
+    "image": "assets/images/hechizos/oscuridad-descendente.png",
+    "short": "Golpea el suelo con un poder abrumador del Vacío. Otorga invencibilidad.",
+    "long": "Golpea el suelo con el poder del ALMA y el Vacío. La onda de choque es más grande y el portador es brevemente invencible durante el impacto.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "30 (impacto) + 30 (onda)",
+      "Ubicación": "Terrenos Cristalizados (Pico Cristalino). Se encuentra en una cueva a la que se accede rompiendo un suelo frágil."
+    },
+    "related": ["salto-desolador", "crystal-peak"]
+  },
+  {
+    "id": "espectros-aulladores",
+    "name": "Espectros Aulladores",
+    "type": "Hechizo",
+    "tags": ["hechizo", "combate", "alma", "area", "vertical"],
+    "image": "assets/images/hechizos/espectros-aulladores.png",
+    "short": "Libera un estallido de almas que gritan hacia arriba.",
+    "long": "Libera un estallido de ALMA hacia arriba, dañando a los enemigos que se encuentren directamente encima del Caballero. Golpea múltiples veces.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "Hasta 39 (3 golpes de 13)",
+      "Ubicación": "Cañón de la Niebla, en el Montículo Siniestro, después de derrotar a un Ancestro Aullador."
+    },
+    "related": ["fogs-canyon", "grito-del-abismo"]
+  },
+  {
+    "id": "grito-del-abismo",
+    "name": "Grito del Abismo",
+    "type": "Hechizo Mejorado",
+    "tags": ["hechizo", "combate", "alma", "area", "vertical", "mejora"],
+    "image": "assets/images/hechizos/grito-del-abismo.png",
+    "short": "Libera un aterrador estallido de almas del Vacío hacia arriba.",
+    "long": "Un grito potenciado por el Abismo. Inflige un daño masivo a los enemigos situados encima del Caballero, golpeando cuatro veces.",
+    "stats": {
+      "Coste de Alma": "33 (1/3 de medidor)",
+      "Daño": "Hasta 80 (4 golpes de 20)",
+      "Ubicación": "El Abismo. Se obtiene usando Espectros Aulladores en el pedestal de la habitación más al fondo a la izquierda."
+    },
+    "related": ["espectros-aulladores", "ancient-basin", "the-abyss"]
+  }
+]
